@@ -21,18 +21,20 @@ Finally, all Generals and Zero Hour media files extracted from their .BIGs. The 
 |<a href="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/ZH_Generals/Textures.big/Art/Textures/USA%20-%20Texture%20-%20avleopard%20-%20avleopard.png"><img src="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/ZH_Generals/Textures.big/Art/Textures/USA%20-%20Texture%20-%20avleopard%20-%20avleopard.png" height="140" /> </a> | <a href="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/TexturesZH.big/Art/Textures/Shared%20-%20Texture%20-%20cbgasstn%20-%20cbgasstn.png"><img src="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/TexturesZH.big/Art/Textures/Shared%20-%20Texture%20-%20cbgasstn%20-%20cbgasstn.png" height="140" /></a> | <a href="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/W3DZH.big/Art/W3D/USA%20-%20Base%20Infrastructure%20-%20Command%20Center%20-%20ABBtCmdHQ%20-%20Four%20View.png"><img src="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/W3DZH.big/Art/W3D/USA%20-%20Base%20Infrastructure%20-%20Command%20Center%20-%20ABBtCmdHQ%20-%20Four%20View.png" height="140" /> </a> |
 
 
+[![Download as Zip](https://img.shields.io/badge/%E2%AC%87%20Download%20as%20Zip-2ea44f?style=for-the-badge)](https://github.com/NerdRocker2/TheBigExtraction/archive/refs/heads/main.zip)
+
 ## Conversions and Renderings
-| Original contents | Converted to | Notes |
-| --- | --- | --- |
-| `.WAV` (8,582) | `.MP3` (8,582) | Source sample rate and channel count preserved. |
-| `.BMP` (6) | `.PNG` (6) | Lossless raster conversion. |
-| `.TGA` (844) | `.PNG` (844) | Alpha preserved where applicable. |
-| `.BIK` (70) | `.MP4` (70) | H.264 video |
-| `.W3D` (9,000) | `.GLB` (6,889) + `.PNG` (6,889) + `.GIF` (267) + `.MP4` (38) | Animated GIFs |
-| `.DDS` (7,111) | `.PNG` (7,111) | Representative 2D renderings |
-| `.WAK` (25) | `.PNG` (25) + `.SVG` (25) + `.CSV` (25) | |
-| `.CSF` (3) | `.CSV` (3) + `.JSON` (3) | UTF-8 catalogs of localized strings |
-| `.DOC` (3) | `.PDF` (3) | PDFs are searchable and paginated |
+| Original contents | Converted to | Locations | Notes |
+| --- | --- | --- | --- |
+| `.WAV` (8,582) | `.MP3` (8,582) | [AudioZH.big](AudioZH.big/Data/Audio/Sounds), [MusicZH.big](MusicZH.big/Data/Audio/Tracks), [AudioEnglishZH.big](AudioEnglishZH.big/Data/Audio/Sounds/English), [SpeechEnglishZH.big](SpeechEnglishZH.big/Data/Audio/Speech/English), [SpeechZH.big](SpeechZH.big/Data/Audio/Speech), [Audio.big](ZH_Generals/Audio.big/Data/Audio/Sounds), [AudioEnglish.big](ZH_Generals/AudioEnglish.big/Data/Audio/Sounds/English), [Music.big](ZH_Generals/Music.big/Data/Audio/Tracks), [Speech.big](ZH_Generals/Speech.big/Data/Audio/Speech), [SpeechEnglish.big](ZH_Generals/SpeechEnglish.big/Data/Audio/Speech/English) | Source sample rate and channel count preserved. |
+| `.BMP` (6) | `.PNG` (6) | [EnglishZH.big](EnglishZH.big/Data/English), [W3DEnglishZH.big](W3DEnglishZH.big/Data/English), [Repository root](./) | Lossless raster conversion. |
+| `.TGA` (844) | `.PNG` (844) | [EnglishZH.big](EnglishZH.big/Data/English/Art/Textures), [MapsZH.big](MapsZH.big/Maps), [TerrainZH.big](TerrainZH.big/Art/Terrain), [TexturesZH.big](TexturesZH.big/Art/Textures), [W3DZH.big](W3DZH.big/Art/W3D), [English.big](ZH_Generals/English.big/Data/English/Art/Textures), [maps.big](ZH_Generals/maps.big/maps), [Patch.big](ZH_Generals/Patch.big/Art/Textures), [Terrain.big](ZH_Generals/Terrain.big/Art/Terrain), [Textures.big](ZH_Generals/Textures.big/Art/Textures), [Data/WaterPlane](Data/WaterPlane), [ZH_Generals/Data/WaterPlane](ZH_Generals/Data/WaterPlane) | Alpha preserved where applicable. |
+| `.BIK` (70) | `.MP4` (70) | [Data/English/Movies](Data/English/Movies), [Data/Movies](Data/Movies), [ZH_Generals/Data/Movies](ZH_Generals/Data/Movies) | H.264 video |
+| `.W3D` (9,000) | `.GLB` (6,889) + `.PNG` (6,889) + `.GIF` (267) + `.MP4` (38) | [PatchZH.big](PatchZH.big/Art/W3D), [W3DEnglishZH.big](W3DEnglishZH.big/Data/English/Art/W3D/_unrenderable), [W3DZH.big](W3DZH.big/Art/W3D), [Patch.big](ZH_Generals/Patch.big/Art/W3D/_unrenderable), [W3D.big](ZH_Generals/W3D.big/Art/W3D) | Animated GIFs |
+| `.DDS` (7,111) | `.PNG` (7,111) | [TexturesZH.big](TexturesZH.big/Art/Textures), [Textures.big](ZH_Generals/Textures.big/Art/Textures) | Representative 2D renderings |
+| `.WAK` (25) | `.PNG` (25) + `.SVG` (25) + `.CSV` (25) | [MapsZH.big](MapsZH.big/Maps), [maps.big](ZH_Generals/maps.big/maps) | |
+| `.CSF` (3) | `.CSV` (3) + `.JSON` (3) | [EnglishZH.big](EnglishZH.big/Data/English), [W3DEnglishZH.big](W3DEnglishZH.big/Data/English), [English.big](ZH_Generals/English.big/Data/English) | UTF-8 catalogs of localized strings |
+| `.DOC` (3) | `.PDF` (3) | [EnglishZH.big](EnglishZH.big/Data/English), [W3DEnglishZH.big](W3DEnglishZH.big/Data/English), [English.big](ZH_Generals/English.big/Data/English) | PDFs are searchable and paginated |
 
 ## File Naming Convention
 
