@@ -7,6 +7,8 @@
 
 Finally, all Generals and Zero Hour media files extracted from their .BIGs. The files are identified, sensibly named and converted to modern media formats. If you ever wanted a Generals sound, image or video, you'll find it here!
 
+[![Download as Zip](assets/download-zip.svg)](https://github.com/NerdRocker2/TheBigExtraction/archive/refs/heads/main.zip)
+
 ## How About an Extraction?
 
  - 32,524 converted files. Every media file from every .BIG file is here with the folder structure preserved
@@ -20,8 +22,6 @@ Finally, all Generals and Zero Hour media files extracted from their .BIGs. The 
 |------|-----|------------|
 |<a href="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/ZH_Generals/Textures.big/Art/Textures/USA%20-%20Texture%20-%20avleopard%20-%20avleopard.png"><img src="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/ZH_Generals/Textures.big/Art/Textures/USA%20-%20Texture%20-%20avleopard%20-%20avleopard.png" height="140" /> </a> | <a href="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/TexturesZH.big/Art/Textures/Shared%20-%20Texture%20-%20cbgasstn%20-%20cbgasstn.png"><img src="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/TexturesZH.big/Art/Textures/Shared%20-%20Texture%20-%20cbgasstn%20-%20cbgasstn.png" height="140" /></a> | <a href="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/W3DZH.big/Art/W3D/USA%20-%20Base%20Infrastructure%20-%20Command%20Center%20-%20ABBtCmdHQ%20-%20Four%20View.png"><img src="https://raw.githubusercontent.com/NerdRocker2/TheBigExtraction/main/W3DZH.big/Art/W3D/USA%20-%20Base%20Infrastructure%20-%20Command%20Center%20-%20ABBtCmdHQ%20-%20Four%20View.png" height="140" /> </a> |
 
-
-[![Download as Zip](https://img.shields.io/badge/%E2%AC%87%20Download%20as%20Zip-2ea44f?style=for-the-badge)](https://github.com/NerdRocker2/TheBigExtraction/archive/refs/heads/main.zip)
 
 ## Conversions and Renderings
 | Original contents | Converted to | Locations | Notes |

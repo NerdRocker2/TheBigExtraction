@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56" font-size="16">
+  <title>Download as Zip</title>
+  <path d="M4 14a4 4 0 0 1 4-4h13l5 6h22a4 4 0 0 1 4 4v25a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="#e9ad35" stroke="#9a6700" stroke-width="1.5"/>
+  <path d="M4 23h48v22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="#ffd66b"/>
+  <path d="M31 16v22" stroke="#6e7781" stroke-width="8"/>
+  <path d="M28 18h3m0 4h3m-6 4h3m0 4h3m-6 4h3" stroke="#f6f8fa" stroke-width="2"/>
+  <rect x="27" y="36" width="8" height="10" rx="2" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+  <path d="M30 40h2v3h-2Z" fill="#57606a"/>
+  <text x="66" y="35" font-family="Arial, Helvetica, sans-serif" font-size="1.25em" fill="#218bff">Download as Zip</text>
+</svg>
